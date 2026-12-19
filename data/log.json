@@ -743,6 +743,12 @@
       "note": "",
       "reportedAt": "2026-12-18T03:44:10.278Z",
       "issue": 154
+    },
+    "2026-12-18": {
+      "status": "success",
+      "note": "Gluten 🆓 !",
+      "reportedAt": "2026-12-19T00:00:33.035Z",
+      "issue": 155
     }
   }
 }
